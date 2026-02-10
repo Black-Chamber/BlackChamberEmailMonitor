@@ -1,3 +1,7 @@
+# ⚠️ PROJECT DEPRECATED ⚠️
+This project has moved to [**BlackChamber - ICES **](https://github.com/BlackChamberSecurity/BlackChamber-ICES). 
+Please update your bookmarks and stars! This repository is now in read-only mode.
+
 # Black Chamber Email Monitor
 Shadow IT and SaaS via Email Log Monitoring
 
